@@ -17,9 +17,9 @@ price and purchase options.
 
 ## Screenshot
 
-![screenshot](images/screenshot.jpg)
+![screenshot1](images/screenshot.jpg)
 
-![screenshot](images/screenshot2.jpg)
+![screenshot2](images/screenshot2.jpg)
 ## Reference
 
 https://www.amazon.com/
